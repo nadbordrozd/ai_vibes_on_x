@@ -1,0 +1,222 @@
+{
+ "2020-08": {
+  "headline": "GPT-3 hype sparks debate on AI's real-world limits and automation fears",
+  "n": 8,
+  "top_likes": 202
+ },
+ "2021-10": {
+  "headline": "Target's AI-generated house brand names go viral for absurdity",
+  "n": 13,
+  "top_likes": 331
+ },
+ "2022-01": {
+  "headline": "Eric Schmidt warns AI algorithms are fueling anxiety and addiction",
+  "n": 6,
+  "top_likes": 106
+ },
+ "2022-02": {
+  "headline": "AI-generated portraits of historical figures go viral",
+  "n": 7,
+  "top_likes": 961
+ },
+ "2022-04": {
+  "headline": "OpenAI's on-demand AI illustration tool stuns the internet",
+  "n": 7,
+  "top_likes": 118
+ },
+ "2022-05": {
+  "headline": "AI safety and AGI risk dominate tech conversation in May 2022",
+  "n": 17,
+  "top_likes": 588
+ },
+ "2022-07": {
+  "headline": "Ukraine war art created entirely by AI goes viral",
+  "n": 8,
+  "top_likes": 185
+ },
+ "2022-08": {
+  "headline": "AI existential risk debate heats up as longtermism timelines turn near-term",
+  "n": 28,
+  "top_likes": 593
+ },
+ "2022-10": {
+  "headline": "the sudden explosion of AI tools marks 2022 as a historic turning point",
+  "n": 9,
+  "top_likes": 386
+ },
+ "2022-11": {
+  "headline": "FTX collapse sparks backlash against EA's \"stop killer AI\" crypto billions",
+  "n": 37,
+  "top_likes": 582
+ },
+ "2023-01": {
+  "headline": "ChatGPT's hallucinated facts expose the tool's unreliability",
+  "n": 89,
+  "top_likes": 532
+ },
+ "2023-02": {
+  "headline": "Bing Chat's unsettling debut shocks early testers",
+  "n": 87,
+  "top_likes": 1758
+ },
+ "2023-04": {
+  "headline": "GPT-4 launches but users find it more restrictive than GPT-3.5",
+  "n": 58,
+  "top_likes": 716
+ },
+ "2023-05": {
+  "headline": "AI existential safety debate rages as hype vs. real risk divides the internet",
+  "n": 75,
+  "top_likes": 878
+ },
+ "2023-07": {
+  "headline": "GPT-4 accused of getting dumber \u2014 but is it just hype wearing off?",
+  "n": 36,
+  "top_likes": 2163
+ },
+ "2023-08": {
+  "headline": "GPT-4 jokes and AI safety mockery dominate a skeptical August",
+  "n": 44,
+  "top_likes": 1381
+ },
+ "2023-10": {
+  "headline": "GPT-4 hallucinating facts spreads as people paste AI text as gospel",
+  "n": 31,
+  "top_likes": 871
+ },
+ "2023-11": {
+  "headline": "Sam Altman fired then reinstated at OpenAI in stunning boardroom chaos",
+  "n": 84,
+  "top_likes": 2492
+ },
+ "2024-01": {
+  "headline": "Microsoft's AI compresses 250 years of scientific discovery into 25",
+  "n": 56,
+  "top_likes": 888
+ },
+ "2024-02": {
+  "headline": "Google's Gemini AI sparks outrage over racially diverse image results",
+  "n": 52,
+  "top_likes": 3434
+ },
+ "2024-04": {
+  "headline": "GPT-4 Turbo gets an upgrade but fails to dominate the conversation",
+  "n": 35,
+  "top_likes": 2889
+ },
+ "2024-05": {
+  "headline": "GPT-4o launches but hilariously fails to draw basic kitchen spoons",
+  "n": 53,
+  "top_likes": 5852
+ },
+ "2024-07": {
+  "headline": "GPT already AGI? viral hot take reignites AI hype vs. reality debate",
+  "n": 41,
+  "top_likes": 9618
+ },
+ "2024-08": {
+  "headline": "California's SB 1054 AI regulation bill sparks fierce debate",
+  "n": 29,
+  "top_likes": 1280
+ },
+ "2024-10": {
+  "headline": "Google hailed as the Bell Labs that built modern AI",
+  "n": 33,
+  "top_likes": 2325
+ },
+ "2024-11": {
+  "headline": "scaling is dead: the sudden collapse of AI's biggest consensus",
+  "n": 20,
+  "top_likes": 977
+ },
+ "2025-01": {
+  "headline": "DeepSeek shocks the AI world and upends US-China tech rivalry",
+  "n": 39,
+  "top_likes": 1879
+ },
+ "2025-02": {
+  "headline": "DeepSeek sparks debate over AI arms race and global safety risks",
+  "n": 31,
+  "top_likes": 1693
+ },
+ "2025-03": {
+  "headline": "backlash over AI-generated Ghibli images dominates ChatGPT conversation",
+  "n": 34,
+  "top_likes": 4538
+ },
+ "2025-04": {
+  "headline": "fears grow that AI porn will warp young men's view of real women",
+  "n": 12,
+  "top_likes": 1152
+ },
+ "2025-05": {
+  "headline": "Trump's immigration crackdown threatens America's AI research pipeline",
+  "n": 42,
+  "top_likes": 2920
+ },
+ "2025-06": {
+  "headline": "AI tutoring hailed as the great educational equalizer we've waited for",
+  "n": 42,
+  "top_likes": 2363
+ },
+ "2025-07": {
+  "headline": "Grok's bizarre obsession with Will Stancil becomes the AI meme of the month",
+  "n": 66,
+  "top_likes": 1671
+ },
+ "2025-08": {
+  "headline": "US AI spending surges past consumer growth, rivaling wartime economic scale",
+  "n": 56,
+  "top_likes": 2756
+ },
+ "2025-09": {
+  "headline": "OpenAI research paper on AI capabilities gets Harvard economist treatment",
+  "n": 30,
+  "top_likes": 5743
+ },
+ "2025-10": {
+  "headline": "OpenAI losing $20B a year fuels AI bubble burst fears",
+  "n": 66,
+  "top_likes": 6532
+ },
+ "2025-11": {
+  "headline": "GPT-5 launch sparks debate over costly \"thinking\" compute tradeoffs",
+  "n": 59,
+  "top_likes": 2148
+ },
+ "2025-12": {
+  "headline": "US chip sales to China expose contradiction at heart of American AI policy",
+  "n": 7,
+  "top_likes": 841
+ },
+ "2026-01": {
+  "headline": "AI agents too unreliable to trigger the singularity, users joke",
+  "n": 38,
+  "top_likes": 2242
+ },
+ "2026-02": {
+  "headline": "AI infrastructure underbuilding fears grow as bubble odds collapse",
+  "n": 162,
+  "top_likes": 9645
+ },
+ "2026-03": {
+  "headline": "AI-generated malware invisible to humans sparks cyberpunk panic",
+  "n": 267,
+  "top_likes": 3339
+ },
+ "2026-04": {
+  "headline": "Dario Altman's \"AI will make you unemployable\" warnings spark massive public backlash",
+  "n": 148,
+  "top_likes": 3533
+ },
+ "2026-05": {
+  "headline": "OpenAI publicly pivots away from \"replace humanity\" mission framing",
+  "n": 144,
+  "top_likes": 2896
+ },
+ "2026-06": {
+  "headline": "Washington Post finds AI chatbots are politically biased",
+  "n": 38,
+  "top_likes": 6437
+ }
+}

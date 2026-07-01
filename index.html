@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Vibe Shift — tracking AI discourse on X (2021–2026)</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+<style>
+  :root{ --ink:#1a1a2e; --muted:#6b7280; --accent:#1565C0; --bg:#fafafc; --card:#fff; --line:#e6e8ef; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--ink);
+        font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap{ max-width:1500px; margin:0 auto; padding:32px 28px 80px; }
+  h1{ font-size:34px; line-height:1.15; margin:0 0 6px; letter-spacing:-0.5px; }
+  .sub{ color:var(--muted); font-size:18px; margin:0 0 28px; }
+  h2{ font-size:24px; margin:48px 0 4px; letter-spacing:-0.3px; }
+  .cap{ color:var(--muted); margin:0 0 16px; font-size:15px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:14px;
+         padding:16px; box-shadow:0 1px 3px rgba(20,30,60,.04); }
+  .intro{ font-size:17px; }
+  .intro b{ color:var(--accent); }
+  .note{ background:#fff8e6; border:1px solid #f0e0a8; border-radius:10px; padding:12px 16px;
+         font-size:14.5px; color:#5b4b1a; margin:18px 0; }
+  .herorow{ display:flex; gap:20px; align-items:stretch; flex-wrap:wrap; }
+  .herorow .chart{ flex:1 1 1040px; min-width:340px; }
+  .panel{ flex:0 0 340px; min-width:280px; }
+  .panel h3{ margin:2px 0 2px; font-size:15px; color:var(--muted); font-weight:600; }
+  .panel .big{ font-size:32px; font-weight:700; color:var(--accent); }
+  .panel .seg{ display:flex; height:10px; border-radius:6px; overflow:hidden; margin:10px 0 4px; }
+  .panel .summary{ font-size:17px; line-height:1.4; margin:14px 0 0; font-weight:600; }
+  .panel .summary .lab{ display:block; font-size:11px; text-transform:uppercase; letter-spacing:.06em;
+                        color:var(--muted); font-weight:600; margin-bottom:2px; }
+  .panel .vlab{ font-size:13px; color:var(--muted); }
+  .chartbox#hero{ min-height:460px; }
+  .toggle{ margin:8px 0 0; }
+  .toggle button{ border:1px solid var(--line); background:#fff; padding:6px 12px; border-radius:8px;
+                  cursor:pointer; font-size:14px; margin-right:6px; }
+  .toggle button.on{ background:var(--accent); color:#fff; border-color:var(--accent); }
+  footer{ color:var(--muted); font-size:13.5px; margin-top:56px; border-top:1px solid var(--line); padding-top:20px; }
+  .chartbox{ min-height:380px; }
+  code{ background:#eef; padding:1px 5px; border-radius:4px; font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>The AI vibe shift, measured</h1>
+  <p class="sub">How public discourse about AI changed on X / Twitter, 2021&ndash;2026.</p>
+
+  <p class="intro">In early 2026 it suddenly felt like <b>everyone</b> was talking about AI. This
+  project checks that hunch against data. The method is simple: take <b>13 prominent
+  commentators</b>, and for every month measure <b>what share of their tweets mention AI</b>
+  using X's full-archive counts. Then sample those AI tweets and have an LLM label each for
+  <b>topic, sentiment, and urgency</b>. A second, account-agnostic view samples the most viral
+  AI tweets across all of X. <i>Hover the first chart to see what the conversation was about
+  each month.</i></p>
+
+  <h2>1 &middot; How much are the commentators talking about AI?</h2>
+  <p class="cap">Share of the 13 commentators' (original) tweets that mention AI, weekly. Hover a
+  point for that month's headlines.</p>
+  <div class="card herorow">
+    <div class="chart chartbox" id="hero"></div>
+    <div id="panel" class="panel"></div>
+  </div>
+
+  <h2>2 &middot; Zoom: 2025&ndash;2026, week by week</h2>
+  <p class="cap">The recent surge at weekly resolution, with weekly headlines. Hover a week.</p>
+  <div class="card herorow">
+    <div class="chart chartbox" id="herozoom"></div>
+    <div id="panelzoom" class="panel"></div>
+  </div>
+
+  <h2>3 &middot; The whole platform (account-agnostic)</h2>
+  <p class="cap">Total AI tweets across all English X each month &mdash; not just the 13 &mdash; rose roughly 14&times;.</p>
+  <div class="card"><div class="chartbox" id="global"></div></div>
+
+  <h2>4 &middot; Did it start to feel like it's really happening?</h2>
+  <p class="cap">Share of AI tweets in the high-imminence register (scored &ge;7/10 = "civilisation-scale,
+  happening now"). Both rose in 2026 &mdash; and the pundits, cooler through 2025, overtook the crowd.</p>
+  <div class="card"><div class="chartbox" id="imminence"></div></div>
+
+  <footer>
+    <p><b>The 13 commentators:</b> Paul Krugman, Matt Yglesias, Ross Douthat, Larry Summers,
+    Ian Bremmer, Fareed Zakaria, Zeynep Tufekci, Yascha Mounk, Josh Barro, Nate Silver,
+    Derek Thompson, Tyler Cowen, Noah Smith. (Some have since left X; their earlier tweets are
+    the 2021&ndash;2024 signal.)</p>
+    <p><b>Method &amp; caveats.</b> Volume = X full-archive tweet counts (billed per request, so a
+    full time series is cheap). Imminence comes from an LLM (Claude) scoring a sample of the
+    matching tweets 0&ndash;10; ~11&ndash;16% of keyword matches are false positives and are filtered.
+    The pooled share is volume-weighted (prolific tweeters count more). "Gen pop" = top tweets by
+    likes from verified English accounts, found via daily relevance sampling.</p>
+    <p>Built for fun as a data exploration. Not affiliated with X.</p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
